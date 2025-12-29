@@ -20,47 +20,34 @@
     <!-- header -->
 
     <nav class="navbar navbar-expand-lg bg-body-tertiary">
-        <div class="container-lg">
+        <div class="container-xxl px-0">
             <a class="navbar-brand" href="#">
-                <div class="logo"> <img src="./images/main-logo.png" alt="logo"></div>
+                <img src="./images/main-logo.png" alt="logo">
             </a>
+
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
+                data-bs-target="#navbarSupportedContent">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#">Home</a>
-                    </li>
 
+            <div class="collapse navbar-collapse text-uppercase " id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto  ">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                            aria-expanded="false">
-                            Pages
-                        </a>
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Pages</a>
                         <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="#">Action</a></li>
                             <li><a class="dropdown-item" href="#">Another action</a></li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
                         </ul>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Blog</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Get Pro</a>
-                    </li>
-
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="# blog">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Get Pro</a></li>
                 </ul>
-                <div>
+
+                <div class="search-icon ms-3 ">
                     <i class="fa-solid fa-magnifying-glass"></i>
                 </div>
             </div>
@@ -68,20 +55,146 @@
     </nav>
 
     <!--home -->
-    <section class="home" class="container-lg">
-        <div class="home-m" class="container-lg">
-            <div class="text" class="container-lg">
-                <h1>Nautical Modern style</h1>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus, vel? Maxime aliquid illum, ex
-                    vitae quae veritatis, quidem tempore, harum itaque nam optio voluptatem iure velit dignissimos
-                    asperiores repellat deserunt.</p>
-                <button type="button" class="btn btn-outline-secondary">view project</button>
-            </div>
-            <div class="banners" class="container-lg"> <img src="./images/main-banner.jpg" alt="logo"></div>
-        </div>
 
+    <section class="home-section py-5" id="home">
+        <div class="container-xxl">
+            <div class="row align-items-center">
+                <!-- Left Text Column -->
+                <div class="col-lg-4 col-md-6 mb-4 mb-lg-0 ">
+                    <h1 class="display-4 fw-bold">Nautical Modern Style</h1>
+                    <p class="lead text-muted">
+                        Suspendisse tempus rhoncus enim pellentesque est vehicula vitae eget.
+                        Viverra imperdiet felis sollicitudin pellentesque cursus sit. Feugiat hac porttitor.
+                    </p>
+                    <a href="#" class="btn btn-outline-secondary">View Project</a>
+                </div>
+
+                <!-- Right Image Column -->
+                <div class="col-lg-8 col-md-6">
+                    <img src="./images/main-banner.jpg" alt="banner" class="img-fluid rounded">
+                </div>
+            </div>
+        </div>
     </section>
-    
+
+    <!-- logos -->
+    <section class="logos py-5 border-bottom ">
+        <div class="d-flex flex-wrap justify-content-evenly align-items-center ">
+            <div class="logo-item ">
+                <img src="./images/brand1.png" alt="brand1" class="img-fluid rounded">
+            </div>
+            <div class="logo-item">
+                <img src="./images/brand2.png" alt="brand2" class="img-fluid rounded">
+            </div>
+            <div class="logo-item ">
+                <img src="./images/brand3.png" alt="brand3" class="img-fluid rounded">
+            </div>
+            <div class="logo-item ">
+                <img src="./images/brand4.png" alt="brand4" class="img-fluid rounded">
+            </div>
+            <div class="logo-item ">
+                <img src="./images/brand5.png" alt="brand5" class="img-fluid rounded">
+            </div>
+        </div>
+    </section>
+
+    <!-- about -->
+    <section class="about py-5" id="about">
+        <div class="container-xxl">
+            <div class="row align-items-center">
+                <!-- Left Image Column -->
+                <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
+                    <img src="./images/section-image.png" alt="about image" class="img-fluid rounded">
+                </div>
+
+                <!-- Right Text Column -->
+                <div class="col-lg-6 col-md-12 text">
+                    <h1 class="display-4 fw-bold">About Me</h1>
+                    <p class="lead text-muted">
+                        "Everything is designed. Few things are designed well."<br>
+                        A pellentesque pretium feugiat vel morbi sagittis lorem habitasse cursus. Suspendisse tempus
+                        rhoncus
+                        enim pellentesque est in neque, elit mattis vehicula vitae eget. Viverra imperdiet felis
+                        sollicitudin tesque cursus sit.
+
+                        Feugiat hac porttitor sem dictum velit, elementum odio. Sed ipsum quis nec eget facilisis. Quis
+                        nibh
+                        ut bibendum nisl quis placerat proin tortor. Mattis in neque, elit mattis morbi sagittis lorem
+                        habitasse consequat.
+                    </p>
+                    <a href="#" class="btn btn-outline-secondary">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- services -->
+    <section class="services">
+        <div class="container-xxl">
+            <div class="row align-items-center">
+                <!-- Left Text Column -->
+                <div class="col-lg-4 col-md-6 mb-4 mb-lg-0 ">
+                    <h1 class="display-4 fw-bold">Services</h1>
+                    <p class="lead text-muted">
+                        Some of my capabilities for your solutions.<br>
+                        Feugiat hac porttitor sem dictum velit, elementum odio. Sed ipsum quis nec eget facilisis. Quis
+                        nibh ut bibendum nisl quis placerat proin tortor. Mattis in neque.
+
+                        Feugiat hac porttitor sem dictum velit, elementum odio. Sed ipsum quis nec eget facilisis quis
+                        nibh ut bibendum.
+                    </p>
+                    <a href="#" class="btn btn-outline-secondary">Contact Me</a>
+                </div>
+
+                <!-- Right Image Column -->
+                <div class="col-lg-8 col-md-6">
+                    <img src="./images/decoration.jpg" alt="banner" class="img-fluid rounded">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Portfolio -->
+    <section class="portfolio py-5">
+        <div class="container-xxl text-center img ">
+            <h1 class="display-4 fw-bold">My Portfolios</h1>
+            <p class="lead text-muted">Designed with my knowledge, skills and passion.</p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="./images/room-item1.jpg" alt="" class="img-fluid mt-4">
+                    <h2 class="fw-bold img-t">The urban artville</h2>
+                </div>
+                <div class="col-md-4">
+                    <img src="./images/room-item2.jpg" alt="" class="img-fluid mt-4">
+                    <h2 class="fw-bold img-t">Magnolia whimsical boxed</h2>
+                </div>
+                <div class="col-md-4">
+                    <img src="./images/room-item3.jpg" alt="" class="img-fluid mt-4">
+                    <h2 class="fw-bold img-t">DeCore minimalism</h2>
+                </div>
+            </div>
+            <div class="row mt-4 mb-5">
+                <div class="col-md-4">
+                    <img src="./images/room-item4.jpg" alt="" class="img-fluid mt-4">
+                    <h2 class="fw-bold img-t">The urban artville</h2>
+                </div>
+                <div class="col-md-4">
+                    <img src="./images/room-item5.jpg" alt="" class="img-fluidmt-4">
+                    <h2 class="fw-bold img-t">The urban artville</h2>
+                </div>
+                <div class="col-md-4">
+                    <img src="./images/room-item6.jpg" alt="" class="img-fluid mt-4">
+                    <h2 class="fw-bold img-t">The urban artville</h2>
+                </div>
+            </div>
+            <a href="#" class="btn btn-outline-secondary">View All Works</a>
+        </div>
+    </section>
+
+
 
 
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
