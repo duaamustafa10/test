@@ -1,0 +1,56 @@
+* {
+    padding: 0;
+    margin: 0;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.head {
+    /* width: 1513px;
+    margin: 0 auto; */
+    background-color: antiquewhite;
+
+}
+
+.home {
+    height: auto;
+    /* 
+    padding: 50px; */
+    background-color: rgb(179, 190, 162);
+
+
+}
+
+.home-m {
+    display: flex;
+    /* align-items: center; */
+}
+
+.text {
+    /* background-color: aqua; */
+    width: 35%;
+    padding: 100px;
+
+}
+
+.text h1 {
+    font-size: 70px;
+    font-weight: 900;
+}
+
+.text p {
+    line-height: 180%;
+    margin-top: 50px;
+}
+
+.banners {
+    /* background-color: aqua; */
+    width: 65%;
+}
+
+.banners img {
+    width: 100%;
+    height: 100%;
+
+}
